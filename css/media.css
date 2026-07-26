@@ -1,0 +1,31 @@
+@media (min-width: 992px) {
+  .dropdown-menu {
+    left: 2%;
+    right: 2%;
+    width: 80% !important;
+  }
+}
+
+@media (min-width: 1400px) {
+  .dropdown-menu {
+    left: 5%;
+    right: 5%;
+    width: 98% !important;
+  }
+}
+@media (max-width: 991px) {
+  .nav-item.dropdown {
+    position: relative;
+  }
+
+  .dropdown-menu {
+    position: static !important;
+    width: 100% !important;
+    left: 0 !important;
+    right: 0 !important;
+    box-shadow: none !important;
+    border-radius: 12px !important;
+    transform: none !important;
+    margin-top: 0 !important;
+  }
+} 
